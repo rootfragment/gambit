@@ -12,7 +12,7 @@ No accounts, no subscriptions, no internet needed once installed.
 | File | Purpose |
 |---|---|
 | `chess_review.py` | The app |
-| `start_chess.sh` | One-command setup and launcher |
+| `start.sh` | One-command setup and launcher |
 | `README.md` | This file |
 
 ## Quick start (Ubuntu)
@@ -20,8 +20,8 @@ No accounts, no subscriptions, no internet needed once installed.
 Put all three files in the same folder, then:
 
 ```bash
-chmod +x start_chess.sh
-./start_chess.sh
+chmod +x start.sh
+./start.sh
 ```
 
 The first run installs anything missing (Stockfish, `python3-tk`,
@@ -141,7 +141,7 @@ proprietary formula.
 - **"Engine not found" popup:** run `which stockfish`. If the path is not
   `/usr/games/stockfish`, set `ENGINE_PATH` in the script.
 - **`No module named 'chess'`:** you are not using the venv. Launch with
-  `./start_chess.sh`.
+  `./start.sh`.
 - **`No module named 'tkinter'`:** run `sudo apt install python3-tk`.
 - **Eval stays on "Analysing...":** wait a few seconds. If it never appears,
   run the app from a terminal and check for error text.
@@ -164,7 +164,7 @@ proprietary formula.
 - Ubuntu (or another Linux with Python 3.8+)
 - Stockfish
 - `python3-tk`
-- The `chess` Python library (installed automatically by `start_chess.sh`)
+- The `chess` Python library (installed automatically by `start.sh`)
 
 Stockfish is free software under the GPL. The `chess` library (python-chess)
 is also free and open source.
